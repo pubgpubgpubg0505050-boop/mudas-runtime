@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Korona</title>
+    <link rel="stylesheet" href="https://fastly.jsdelivr.net/gh/korona-lat/korona-static@6709e3f7e036eca025f8b37db2e9e46cfabdece1/embed.css">
+    <script src="https://fastly.jsdelivr.net/gh/korona-lat/korona-static@6709e3f7e036eca025f8b37db2e9e46cfabdece1/sealjet/sealjet.js" defer></script>
+    <script src="https://fastly.jsdelivr.net/gh/korona-lat/korona-static@6709e3f7e036eca025f8b37db2e9e46cfabdece1/sealjet/sealjet.api.js" defer></script>
+    <script type="module" src="./embed-custom.js"></script>
+  </head>
+  <body>
+    <main id="korona-runtime-root">
+      <section id="runtime-stage" aria-live="polite">
+        <div class="runtime-orb" aria-hidden="true"></div>
+        <strong>korona</strong>
+        <p id="runtime-message">Preparing secure browser runtime…</p>
+      </section>
+      <iframe id="runtime-frame" title="Korona browser" allow="fullscreen; autoplay; clipboard-read; clipboard-write"></iframe>
+    </main>
+  </body>
+</html>
